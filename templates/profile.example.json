@@ -1,0 +1,19 @@
+{
+  "capital_usdt_min": 100,
+  "capital_usdt_max": 500,
+  "vip_level": 0,
+  "gt_fee_discount": true,
+  "holdings": ["USDT", "USDC"],
+  "used_modules": [
+    "convert",
+    "copy_trading",
+    "futures",
+    "dual_investment",
+    "trading_bots"
+  ],
+  "risk_modes": [
+    "zero_wear_perks",
+    "trial_fund_asymmetric_upside",
+    "positive_ev_spot_grinding"
+  ]
+}

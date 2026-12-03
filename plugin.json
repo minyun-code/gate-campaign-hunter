@@ -1,0 +1,18 @@
+{
+  "name": "gate-campaign-hunter",
+  "displayName": "Gate Campaign Hunter",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "description": "Discover, source-verify, and audit real net EV of active Gate.com campaigns across coding agents, with optional HTML digest email delivery.",
+  "author": {
+    "name": "minyun-code (wei)",
+    "url": "https://github.com/minyun-code"
+  },
+  "homepage": "https://github.com/minyun-code/gate-campaign-hunter#readme",
+  "repository": "https://github.com/minyun-code/gate-campaign-hunter",
+  "suggestedPrompts": [
+    "帮我查查今天 Gate 有没有适合我账户的正收益活动，按稳赚/狙击/避坑分类并附上公告原文出处",
+    "评估一下 Gate 当前这个活动的值得度，把手续费/闪兑点差磨损和真实奖励介质算清楚",
+    "帮我在服务器上配置每日 Gate 活动巡检定时任务并把简报发送到我的邮箱"
+  ]
+}

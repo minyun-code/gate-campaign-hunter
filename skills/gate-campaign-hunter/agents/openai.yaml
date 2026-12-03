@@ -1,0 +1,3 @@
+interface:
+  display_name: "Gate Campaign Hunter"
+  short_description: "检索、公告原文溯源并精算 Gate.com 正收益活动，支持防反撸过滤与每日邮件简报推送"

@@ -1,0 +1,16 @@
+请立即加载并严格执行技能 `gate-campaign-hunter`，完成今日的 Gate.com 正收益活动巡检并发送邮件到我的邮箱。
+
+执行步骤要求：
+1. 先确认当前系统准确时间（Asia/Shanghai / UTC+8）。
+2. 检查并读取运行目录 `~/.gate-campaign-hunter/`（若设置了环境变量 `GATE_HUNTER_HOME` 则以它为准）：
+   - 读取 `profile.json`（若不存在则按散户小资金默认画像：`100~500 USDT` 稳定币、`VIP 0`、`GT 抵扣 0.09%`、闪兑等基础模块已用过）；
+   - 读取 `state.json`（若不存在则视为空状态 `{"last_run_utc8":"","seen_articles":{}}`）。
+3. 联网检索当前（UTC+8 今日）仍在有效期内的 Gate.com 官方活动，重点排查 Launchpool、CandyDrop、疯狂星期三、余币宝/闲钱宝、交易机器人/网格、零成本跟单、HODLer Airdrop 及各类限时活动。
+4. 严格执行 `gate-campaign-hunter` 中的强制溯源与四大反撸审计准则：
+   - 核查官网公告中心 `https://www.gate.com/zh/announcements/article/<ID>` 条款，严禁仅依赖移动端活动落地页，严禁尝试绕过任何反爬/403页面；
+   - 严格区分「官方公告原文」与「数学推算结论」。
+5. 对照 `state.json` 按四段式生成简报（今日新上线必看 / 临近截止或狙击窗口提醒 / 进行中正收益速览表 / 近期新上避坑提示），写入 `~/.gate-campaign-hunter/latest-digest.md`。
+6. 找到当前已安装的 `gate-campaign-hunter` 技能目录下的 `scripts/send_digest_email.py` 并执行发信：
+   `python3 "<SKILL_DIR>/scripts/send_digest_email.py" --subject "[Gate 每日巡检 $(date +%F)] 今日正收益活动与避坑简报" --body-file ~/.gate-campaign-hunter/latest-digest.md`
+7. 只有在发信脚本返回退出码 0（EMAIL_SENT_OK）后，才更新 `~/.gate-campaign-hunter/state.json`（记录新发现活动的 article ID 与截止时间，并清理已过期超过 7 天的旧记录）。
+8. 在终端简明输出本次发现的新增活动数、提醒数及发信状态后结束。

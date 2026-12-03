@@ -1,0 +1,24 @@
+# Runtime secrets & user profiles (NEVER commit personal credentials or state)
+mail.env
+*.env
+!*.env.example
+profile.json
+local.config.json
+**/local.config.json
+state.json
+latest-digest.md
+headless-overlay.yml
+!templates/headless-overlay.yml
+
+# Logs & temporary files
+logs/
+*.log
+*.tmp
+run.lock
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
